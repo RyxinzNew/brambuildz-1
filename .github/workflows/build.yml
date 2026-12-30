@@ -17,10 +17,6 @@ on:
         description: "Build Payload (JSON)"
         required: true
 
-# Token hanya boleh membaca: kode di ZIP user tidak bisa mengubah repo.
-permissions:
-  contents: read
-
 jobs:
   build:
     runs-on: ubuntu-latest
